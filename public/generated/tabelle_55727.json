@@ -2,10 +2,10 @@
   {
     "rank": 1,
     "team": "BG Bonn 7",
-    "games": 7,
-    "wins": 7,
-    "points": 772,
-    "baskets": "561"
+    "games": 8,
+    "wins": 8,
+    "points": 878,
+    "baskets": "646"
   },
   {
     "rank": 2,
@@ -26,10 +26,10 @@
   {
     "rank": 4,
     "team": "TV Lohmar",
-    "games": 7,
-    "wins": 4,
-    "points": 510,
-    "baskets": "50"
+    "games": 8,
+    "wins": 5,
+    "points": 600,
+    "baskets": "78"
   },
   {
     "rank": 5,
@@ -42,18 +42,18 @@
   {
     "rank": 6,
     "team": "BG Bonn 4",
-    "games": 7,
+    "games": 8,
     "wins": 3,
-    "points": 379,
-    "baskets": "-72"
+    "points": 441,
+    "baskets": "-100"
   },
   {
     "rank": 7,
     "team": "SpVgg Lülsdorf-Ranzel 1959",
-    "games": 7,
+    "games": 8,
     "wins": 3,
-    "points": 345,
-    "baskets": "-156"
+    "points": 366,
+    "baskets": "-241"
   },
   {
     "rank": 8,

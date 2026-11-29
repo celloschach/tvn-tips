@@ -1,6 +1,14 @@
 [
   {
     "rank": 1,
+    "team": "SpVgg Lülsdorf-Ranzel 1959 e.V.",
+    "games": 3,
+    "wins": 3,
+    "points": 316,
+    "baskets": "113"
+  },
+  {
+    "rank": 2,
     "team": "TV Neunkirchen",
     "games": 4,
     "wins": 3,
@@ -8,28 +16,20 @@
     "baskets": "220"
   },
   {
-    "rank": 2,
-    "team": "SpVgg Lülsdorf-Ranzel 1959 e.V.",
-    "games": 2,
-    "wins": 2,
-    "points": 186,
-    "baskets": "41"
-  },
-  {
     "rank": 3,
     "team": "Bonner SV Roleber",
-    "games": 3,
-    "wins": 2,
-    "points": 228,
-    "baskets": "-12"
+    "games": 4,
+    "wins": 3,
+    "points": 339,
+    "baskets": "65"
   },
   {
     "rank": 4,
     "team": "Dragons Rhöndorf 2",
-    "games": 4,
+    "games": 5,
     "wins": 2,
-    "points": 304,
-    "baskets": "7"
+    "points": 362,
+    "baskets": "-65"
   },
   {
     "rank": 5,
@@ -42,10 +42,10 @@
   {
     "rank": 6,
     "team": "Hennefer Turnverein 2",
-    "games": 3,
+    "games": 4,
     "wins": 0,
-    "points": 102,
-    "baskets": "-150"
+    "points": 136,
+    "baskets": "-227"
   },
   {
     "rank": 7,

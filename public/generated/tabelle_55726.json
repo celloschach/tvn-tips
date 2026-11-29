@@ -18,29 +18,21 @@
   {
     "rank": 3,
     "team": "Dragons Rhöndorf 2",
-    "games": 5,
-    "wins": 3,
-    "points": 339,
-    "baskets": "91"
+    "games": 6,
+    "wins": 4,
+    "points": 434,
+    "baskets": "146"
   },
   {
     "rank": 4,
     "team": "Sieglarer TV",
-    "games": 5,
-    "wins": 2,
-    "points": 277,
-    "baskets": "-97"
+    "games": 6,
+    "wins": 3,
+    "points": 382,
+    "baskets": "-50"
   },
   {
     "rank": 5,
-    "team": "Bonner SV Roleber 2",
-    "games": 5,
-    "wins": 2,
-    "points": 250,
-    "baskets": "-110"
-  },
-  {
-    "rank": 6,
     "team": "Dragons Rhöndorf 3",
     "games": 5,
     "wins": 2,
@@ -48,12 +40,20 @@
     "baskets": "-10"
   },
   {
+    "rank": 6,
+    "team": "Bonner SV Roleber 2",
+    "games": 6,
+    "wins": 2,
+    "points": 290,
+    "baskets": "-165"
+  },
+  {
     "rank": 7,
     "team": "BG Bonn 6",
-    "games": 5,
+    "games": 6,
     "wins": 1,
-    "points": 294,
-    "baskets": "-48"
+    "points": 352,
+    "baskets": "-95"
   },
   {
     "rank": 8,

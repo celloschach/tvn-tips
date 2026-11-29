@@ -33,6 +33,14 @@
   },
   {
     "rank": 5,
+    "team": "SG Chateau Bonn",
+    "games": 7,
+    "wins": 4,
+    "points": 471,
+    "baskets": "8"
+  },
+  {
+    "rank": 6,
     "team": "TSV Bayer 04 Leverkusen 4",
     "games": 6,
     "wins": 3,
@@ -40,7 +48,7 @@
     "baskets": "20"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "team": "VfL Gummersbach 2",
     "games": 6,
     "wins": 3,
@@ -48,20 +56,12 @@
     "baskets": "-49"
   },
   {
-    "rank": 7,
+    "rank": 8,
     "team": "Dragons Rhöndorf 4",
     "games": 6,
     "wins": 3,
     "points": 416,
     "baskets": "-40"
-  },
-  {
-    "rank": 8,
-    "team": "SG Chateau Bonn",
-    "games": 6,
-    "wins": 3,
-    "points": 392,
-    "baskets": "5"
   },
   {
     "rank": 9,
@@ -74,10 +74,10 @@
   {
     "rank": 10,
     "team": "Troisdorfer LG",
-    "games": 6,
+    "games": 7,
     "wins": 1,
-    "points": 355,
-    "baskets": "-61"
+    "points": 431,
+    "baskets": "-64"
   },
   {
     "rank": 11,

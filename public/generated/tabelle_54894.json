@@ -2,37 +2,29 @@
   {
     "rank": 1,
     "team": "SG Sechtem",
-    "games": 4,
-    "wins": 4,
-    "points": 358,
-    "baskets": "194"
+    "games": 5,
+    "wins": 5,
+    "points": 445,
+    "baskets": "222"
   },
   {
     "rank": 2,
     "team": "BBV Köln-Nordwest 2",
-    "games": 5,
-    "wins": 4,
-    "points": 428,
-    "baskets": "189"
+    "games": 6,
+    "wins": 5,
+    "points": 512,
+    "baskets": "215"
   },
   {
     "rank": 3,
     "team": "TV Neunkirchen",
-    "games": 3,
+    "games": 4,
     "wins": 3,
-    "points": 245,
-    "baskets": "115"
+    "points": 304,
+    "baskets": "87"
   },
   {
     "rank": 4,
-    "team": "BG Aachen",
-    "games": 5,
-    "wins": 3,
-    "points": 298,
-    "baskets": "53"
-  },
-  {
-    "rank": 5,
     "team": "Hürther BC 2",
     "games": 5,
     "wins": 3,
@@ -40,12 +32,20 @@
     "baskets": "43"
   },
   {
-    "rank": 6,
+    "rank": 5,
     "team": "DJK Köln-Nord",
     "games": 5,
     "wins": 3,
     "points": 325,
     "baskets": "-14"
+  },
+  {
+    "rank": 6,
+    "team": "BG Aachen",
+    "games": 6,
+    "wins": 3,
+    "points": 356,
+    "baskets": "27"
   },
   {
     "rank": 7,
