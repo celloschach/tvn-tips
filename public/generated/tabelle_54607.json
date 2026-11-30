@@ -9,27 +9,27 @@
   },
   {
     "rank": 2,
-    "team": "TuS Mondorf",
-    "games": 5,
-    "wins": 4,
-    "points": 423,
-    "baskets": "57"
+    "team": "SG Bergische Löwen 3",
+    "games": 6,
+    "wins": 5,
+    "points": 478,
+    "baskets": "77"
   },
   {
     "rank": 3,
-    "team": "SG Bergische Löwen 3",
-    "games": 5,
-    "wins": 4,
-    "points": 382,
-    "baskets": "49"
-  },
-  {
-    "rank": 4,
     "team": "SC Fast-Break Leverkusen 2",
     "games": 6,
     "wins": 4,
     "points": 409,
     "baskets": "75"
+  },
+  {
+    "rank": 4,
+    "team": "TuS Mondorf",
+    "games": 6,
+    "wins": 4,
+    "points": 481,
+    "baskets": "22"
   },
   {
     "rank": 5,
@@ -49,11 +49,11 @@
   },
   {
     "rank": 7,
-    "team": "VfL Gummersbach 2",
+    "team": "Radevormwalder TV",
     "games": 6,
     "wins": 3,
-    "points": 350,
-    "baskets": "-49"
+    "points": 382,
+    "baskets": "1"
   },
   {
     "rank": 8,
@@ -65,11 +65,11 @@
   },
   {
     "rank": 9,
-    "team": "Radevormwalder TV",
-    "games": 5,
-    "wins": 2,
-    "points": 289,
-    "baskets": "-34"
+    "team": "VfL Gummersbach 2",
+    "games": 7,
+    "wins": 3,
+    "points": 418,
+    "baskets": "-77"
   },
   {
     "rank": 10,

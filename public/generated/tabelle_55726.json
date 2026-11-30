@@ -1,19 +1,19 @@
 [
   {
     "rank": 1,
+    "team": "TuS Mondorf",
+    "games": 6,
+    "wins": 6,
+    "points": 582,
+    "baskets": "371"
+  },
+  {
+    "rank": 2,
     "team": "TV Neunkirchen",
     "games": 6,
     "wins": 6,
     "points": 558,
     "baskets": "354"
-  },
-  {
-    "rank": 2,
-    "team": "TuS Mondorf",
-    "games": 5,
-    "wins": 5,
-    "points": 483,
-    "baskets": "294"
   },
   {
     "rank": 3,
@@ -33,19 +33,19 @@
   },
   {
     "rank": 5,
-    "team": "Dragons Rhöndorf 3",
-    "games": 5,
-    "wins": 2,
-    "points": 260,
-    "baskets": "-10"
-  },
-  {
-    "rank": 6,
     "team": "Bonner SV Roleber 2",
     "games": 6,
     "wins": 2,
     "points": 290,
     "baskets": "-165"
+  },
+  {
+    "rank": 6,
+    "team": "Dragons Rhöndorf 3",
+    "games": 6,
+    "wins": 2,
+    "points": 282,
+    "baskets": "-87"
   },
   {
     "rank": 7,
