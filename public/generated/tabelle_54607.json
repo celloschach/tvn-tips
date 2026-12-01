@@ -1,19 +1,19 @@
 [
   {
     "rank": 1,
+    "team": "SG Bergische Löwen 3",
+    "games": 7,
+    "wins": 6,
+    "points": 565,
+    "baskets": "114"
+  },
+  {
+    "rank": 2,
     "team": "TV Neunkirchen 2",
     "games": 6,
     "wins": 5,
     "points": 465,
     "baskets": "118"
-  },
-  {
-    "rank": 2,
-    "team": "SG Bergische Löwen 3",
-    "games": 6,
-    "wins": 5,
-    "points": 478,
-    "baskets": "77"
   },
   {
     "rank": 3,
@@ -49,14 +49,6 @@
   },
   {
     "rank": 7,
-    "team": "Radevormwalder TV",
-    "games": 6,
-    "wins": 3,
-    "points": 382,
-    "baskets": "1"
-  },
-  {
-    "rank": 8,
     "team": "Dragons Rhöndorf 4",
     "games": 6,
     "wins": 3,
@@ -64,12 +56,20 @@
     "baskets": "-40"
   },
   {
-    "rank": 9,
+    "rank": 8,
     "team": "VfL Gummersbach 2",
     "games": 7,
     "wins": 3,
     "points": 418,
     "baskets": "-77"
+  },
+  {
+    "rank": 9,
+    "team": "Radevormwalder TV",
+    "games": 7,
+    "wins": 3,
+    "points": 432,
+    "baskets": "-36"
   },
   {
     "rank": 10,
