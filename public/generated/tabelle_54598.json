@@ -2,18 +2,18 @@
   {
     "rank": 1,
     "team": "Sieglarer TV",
-    "games": 7,
-    "wins": 7,
-    "points": 386,
-    "baskets": "215"
+    "games": 6,
+    "wins": 6,
+    "points": 336,
+    "baskets": "180"
   },
   {
     "rank": 2,
     "team": "SG Sechtem",
-    "games": 7,
-    "wins": 6,
-    "points": 529,
-    "baskets": "262"
+    "games": 6,
+    "wins": 5,
+    "points": 444,
+    "baskets": "201"
   },
   {
     "rank": 3,
@@ -34,33 +34,33 @@
   {
     "rank": 5,
     "team": "Talents BonnRhöndorf 5",
-    "games": 7,
-    "wins": 3,
-    "points": 257,
-    "baskets": "-50"
+    "games": 6,
+    "wins": 2,
+    "points": 188,
+    "baskets": "-75"
   },
   {
     "rank": 6,
-    "team": "TS Frechen",
-    "games": 5,
+    "team": "BTV Basketball Brühl 2",
+    "games": 6,
     "wins": 1,
-    "points": 166,
-    "baskets": "-141"
+    "points": 147,
+    "baskets": "-167"
   },
   {
     "rank": 7,
     "team": "Kahramanlar-Die Brühler Helden",
-    "games": 7,
-    "wins": 1,
-    "points": 297,
-    "baskets": "-108"
+    "games": 6,
+    "wins": 0,
+    "points": 241,
+    "baskets": "-140"
   },
   {
     "rank": 8,
-    "team": "BTV Basketball Brühl 2",
-    "games": 7,
-    "wins": 1,
-    "points": 194,
-    "baskets": "-179"
+    "team": "TS Frechen",
+    "games": 0,
+    "wins": 0,
+    "points": 0,
+    "baskets": "0"
   }
 ]
