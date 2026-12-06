@@ -2,15 +2,15 @@
   {
     "rank": 1,
     "team": "SG Sechtem",
-    "games": 5,
-    "wins": 5,
-    "points": 445,
-    "baskets": "222"
+    "games": 6,
+    "wins": 6,
+    "points": 547,
+    "baskets": "308"
   },
   {
     "rank": 2,
     "team": "BBV Köln-Nordwest 2",
-    "games": 6,
+    "games": 7,
     "wins": 5,
     "points": 512,
     "baskets": "215"
@@ -57,14 +57,6 @@
   },
   {
     "rank": 8,
-    "team": "Talents BonnRhöndorf 3",
-    "games": 5,
-    "wins": 1,
-    "points": 273,
-    "baskets": "-108"
-  },
-  {
-    "rank": 9,
     "team": "BTV Basketball Brühl 2",
     "games": 5,
     "wins": 1,
@@ -72,9 +64,17 @@
     "baskets": "-123"
   },
   {
+    "rank": 9,
+    "team": "Talents BonnRhöndorf 3",
+    "games": 6,
+    "wins": 1,
+    "points": 289,
+    "baskets": "-194"
+  },
+  {
     "rank": 10,
     "team": "Talents BonnRhöndorf 4",
-    "games": 5,
+    "games": 6,
     "wins": 0,
     "points": 190,
     "baskets": "-204"

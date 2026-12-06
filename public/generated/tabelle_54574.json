@@ -1,19 +1,19 @@
 [
   {
     "rank": 1,
-    "team": "TuS BW Königsdorf",
-    "games": 7,
-    "wins": 6,
-    "points": 583,
-    "baskets": "119"
-  },
-  {
-    "rank": 2,
     "team": "BG Köln",
     "games": 7,
     "wins": 6,
     "points": 645,
     "baskets": "122"
+  },
+  {
+    "rank": 2,
+    "team": "TuS BW Königsdorf",
+    "games": 8,
+    "wins": 6,
+    "points": 653,
+    "baskets": "104"
   },
   {
     "rank": 3,
@@ -25,14 +25,6 @@
   },
   {
     "rank": 4,
-    "team": "BG Bonn",
-    "games": 8,
-    "wins": 5,
-    "points": 626,
-    "baskets": "23"
-  },
-  {
-    "rank": 5,
     "team": "Telekom Baskets Bonn 3",
     "games": 8,
     "wins": 5,
@@ -40,23 +32,23 @@
     "baskets": "84"
   },
   {
+    "rank": 5,
+    "team": "BG Bonn",
+    "games": 8,
+    "wins": 5,
+    "points": 626,
+    "baskets": "23"
+  },
+  {
     "rank": 6,
     "team": "DJK Südwest Köln 2",
-    "games": 7,
-    "wins": 4,
-    "points": 501,
-    "baskets": "8"
+    "games": 8,
+    "wins": 5,
+    "points": 568,
+    "baskets": "11"
   },
   {
     "rank": 7,
-    "team": "TS Frechen",
-    "games": 7,
-    "wins": 3,
-    "points": 455,
-    "baskets": "-72"
-  },
-  {
-    "rank": 8,
     "team": "Dragons Rhöndorf 2",
     "games": 7,
     "wins": 3,
@@ -64,7 +56,7 @@
     "baskets": "-39"
   },
   {
-    "rank": 9,
+    "rank": 8,
     "team": "RheinStars Köln 3",
     "games": 8,
     "wins": 3,
@@ -72,27 +64,35 @@
     "baskets": "-18"
   },
   {
+    "rank": 9,
+    "team": "TS Frechen",
+    "games": 8,
+    "wins": 3,
+    "points": 519,
+    "baskets": "-75"
+  },
+  {
     "rank": 10,
     "team": "DJK Bad Münstereifel",
-    "games": 7,
-    "wins": 2,
-    "points": 468,
-    "baskets": "-128"
+    "games": 8,
+    "wins": 3,
+    "points": 540,
+    "baskets": "-124"
   },
   {
     "rank": 11,
     "team": "Hürther BC",
-    "games": 7,
-    "wins": 1,
-    "points": 513,
-    "baskets": "-53"
+    "games": 8,
+    "wins": 2,
+    "points": 598,
+    "baskets": "-38"
   },
   {
     "rank": 12,
     "team": "Haarener TE",
-    "games": 7,
+    "games": 8,
     "wins": 0,
-    "points": 518,
-    "baskets": "-105"
+    "points": 586,
+    "baskets": "-109"
   }
 ]

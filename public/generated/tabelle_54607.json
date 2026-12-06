@@ -18,10 +18,10 @@
   {
     "rank": 3,
     "team": "SC Fast-Break Leverkusen 2",
-    "games": 6,
-    "wins": 4,
-    "points": 409,
-    "baskets": "75"
+    "games": 7,
+    "wins": 5,
+    "points": 475,
+    "baskets": "83"
   },
   {
     "rank": 4,
@@ -33,6 +33,14 @@
   },
   {
     "rank": 5,
+    "team": "Dragons Rhöndorf 4",
+    "games": 7,
+    "wins": 4,
+    "points": 505,
+    "baskets": "-17"
+  },
+  {
+    "rank": 6,
     "team": "SG Chateau Bonn",
     "games": 7,
     "wins": 4,
@@ -40,20 +48,12 @@
     "baskets": "8"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "team": "TSV Bayer 04 Leverkusen 4",
     "games": 6,
     "wins": 3,
     "points": 471,
     "baskets": "20"
-  },
-  {
-    "rank": 7,
-    "team": "Dragons Rhöndorf 4",
-    "games": 6,
-    "wins": 3,
-    "points": 416,
-    "baskets": "-40"
   },
   {
     "rank": 8,
@@ -74,18 +74,18 @@
   {
     "rank": 10,
     "team": "Troisdorfer LG",
-    "games": 7,
+    "games": 8,
     "wins": 1,
-    "points": 431,
-    "baskets": "-64"
+    "points": 489,
+    "baskets": "-72"
   },
   {
     "rank": 11,
     "team": "TuS Opladen",
-    "games": 7,
+    "games": 8,
     "wins": 0,
-    "points": 442,
-    "baskets": "-140"
+    "points": 508,
+    "baskets": "-163"
   },
   {
     "rank": 12,
