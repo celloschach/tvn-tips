@@ -2,10 +2,10 @@
   {
     "rank": 1,
     "team": "BG Köln",
-    "games": 7,
-    "wins": 6,
-    "points": 645,
-    "baskets": "122"
+    "games": 8,
+    "wins": 7,
+    "points": 724,
+    "baskets": "137"
   },
   {
     "rank": 2,
@@ -49,19 +49,19 @@
   },
   {
     "rank": 7,
-    "team": "Dragons Rhöndorf 2",
-    "games": 7,
-    "wins": 3,
-    "points": 497,
-    "baskets": "-39"
-  },
-  {
-    "rank": 8,
     "team": "RheinStars Köln 3",
     "games": 8,
     "wins": 3,
     "points": 655,
     "baskets": "-18"
+  },
+  {
+    "rank": 8,
+    "team": "DJK Bad Münstereifel",
+    "games": 8,
+    "wins": 3,
+    "points": 540,
+    "baskets": "-124"
   },
   {
     "rank": 9,
@@ -73,11 +73,11 @@
   },
   {
     "rank": 10,
-    "team": "DJK Bad Münstereifel",
+    "team": "Dragons Rhöndorf 2",
     "games": 8,
     "wins": 3,
-    "points": 540,
-    "baskets": "-124"
+    "points": 561,
+    "baskets": "-54"
   },
   {
     "rank": 11,

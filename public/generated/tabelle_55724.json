@@ -10,10 +10,10 @@
   {
     "rank": 2,
     "team": "Dragons Rhöndorf 2",
-    "games": 4,
-    "wins": 3,
-    "points": 405,
-    "baskets": "243"
+    "games": 5,
+    "wins": 4,
+    "points": 505,
+    "baskets": "311"
   },
   {
     "rank": 3,
@@ -26,25 +26,25 @@
   {
     "rank": 4,
     "team": "TSV Seelscheid",
-    "games": 4,
+    "games": 5,
     "wins": 2,
-    "points": 228,
-    "baskets": "-66"
+    "points": 260,
+    "baskets": "-134"
   },
   {
     "rank": 5,
     "team": "TV Lohmar",
-    "games": 4,
-    "wins": 0,
-    "points": 129,
-    "baskets": "-223"
+    "games": 5,
+    "wins": 1,
+    "points": 207,
+    "baskets": "-191"
   },
   {
     "rank": 6,
     "team": "TV Neunkirchen 2",
-    "games": 4,
+    "games": 5,
     "wins": 0,
-    "points": 121,
-    "baskets": "-332"
+    "points": 167,
+    "baskets": "-364"
   }
 ]

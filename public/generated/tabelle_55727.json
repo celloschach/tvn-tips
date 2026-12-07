@@ -2,10 +2,10 @@
   {
     "rank": 1,
     "team": "BG Bonn 7",
-    "games": 8,
-    "wins": 8,
-    "points": 878,
-    "baskets": "646"
+    "games": 9,
+    "wins": 9,
+    "points": 956,
+    "baskets": "673"
   },
   {
     "rank": 2,
@@ -18,10 +18,10 @@
   {
     "rank": 3,
     "team": "TSV Seelscheid 1920",
-    "games": 8,
+    "games": 9,
     "wins": 7,
-    "points": 745,
-    "baskets": "286"
+    "points": 796,
+    "baskets": "259"
   },
   {
     "rank": 4,
@@ -33,19 +33,19 @@
   },
   {
     "rank": 5,
-    "team": "Dragons Rhöndorf 4",
-    "games": 8,
-    "wins": 4,
-    "points": 626,
-    "baskets": "134"
-  },
-  {
-    "rank": 6,
     "team": "BG Bonn 4",
     "games": 9,
     "wins": 4,
     "points": 444,
     "baskets": "-108"
+  },
+  {
+    "rank": 6,
+    "team": "Dragons Rhöndorf 4",
+    "games": 9,
+    "wins": 4,
+    "points": 626,
+    "baskets": "114"
   },
   {
     "rank": 7,
@@ -74,9 +74,9 @@
   {
     "rank": 10,
     "team": "TV Neunkirchen 3",
-    "games": 8,
-    "wins": 0,
-    "points": 258,
-    "baskets": "-478"
+    "games": 9,
+    "wins": 1,
+    "points": 278,
+    "baskets": "-458"
   }
 ]
