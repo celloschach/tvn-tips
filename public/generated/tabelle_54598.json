@@ -10,26 +10,26 @@
   {
     "rank": 2,
     "team": "SG Sechtem",
-    "games": 7,
-    "wins": 6,
-    "points": 512,
-    "baskets": "217"
+    "games": 8,
+    "wins": 7,
+    "points": 576,
+    "baskets": "240"
   },
   {
     "rank": 3,
     "team": "TV Neunkirchen",
-    "games": 7,
-    "wins": 4,
-    "points": 350,
-    "baskets": "50"
+    "games": 8,
+    "wins": 5,
+    "points": 395,
+    "baskets": "62"
   },
   {
     "rank": 4,
     "team": "Post-SV Bonn",
-    "games": 6,
+    "games": 7,
     "wins": 3,
-    "points": 281,
-    "baskets": "-65"
+    "points": 314,
+    "baskets": "-77"
   },
   {
     "rank": 5,
@@ -50,10 +50,10 @@
   {
     "rank": 7,
     "team": "Kahramanlar-Die Brühler Helden",
-    "games": 6,
+    "games": 7,
     "wins": 0,
-    "points": 241,
-    "baskets": "-140"
+    "points": 282,
+    "baskets": "-163"
   },
   {
     "rank": 8,
