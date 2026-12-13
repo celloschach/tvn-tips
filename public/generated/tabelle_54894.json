@@ -25,19 +25,19 @@
   },
   {
     "rank": 4,
-    "team": "DJK Köln-Nord",
-    "games": 6,
+    "team": "BG Aachen",
+    "games": 7,
     "wins": 4,
-    "points": 409,
-    "baskets": "13"
+    "points": 411,
+    "baskets": "32"
   },
   {
     "rank": 5,
-    "team": "BG Aachen",
-    "games": 6,
-    "wins": 3,
-    "points": 356,
-    "baskets": "27"
+    "team": "DJK Köln-Nord",
+    "games": 7,
+    "wins": 4,
+    "points": 459,
+    "baskets": "8"
   },
   {
     "rank": 6,
@@ -49,6 +49,14 @@
   },
   {
     "rank": 7,
+    "team": "BTV Basketball Brühl 2",
+    "games": 7,
+    "wins": 2,
+    "points": 295,
+    "baskets": "-177"
+  },
+  {
+    "rank": 8,
     "team": "RheinStars Köln 2",
     "games": 7,
     "wins": 2,
@@ -56,20 +64,12 @@
     "baskets": "-224"
   },
   {
-    "rank": 8,
-    "team": "BTV Basketball Brühl 2",
-    "games": 6,
-    "wins": 1,
-    "points": 242,
-    "baskets": "-188"
-  },
-  {
     "rank": 9,
     "team": "Talents BonnRhöndorf 3",
-    "games": 6,
+    "games": 7,
     "wins": 1,
-    "points": 289,
-    "baskets": "-194"
+    "points": 331,
+    "baskets": "-205"
   },
   {
     "rank": 10,

@@ -33,6 +33,14 @@
   },
   {
     "rank": 5,
+    "team": "TSV Bayer 04 Leverkusen 4",
+    "games": 7,
+    "wins": 4,
+    "points": 552,
+    "baskets": "49"
+  },
+  {
+    "rank": 6,
     "team": "Dragons Rhöndorf 4",
     "games": 7,
     "wins": 4,
@@ -40,20 +48,12 @@
     "baskets": "-17"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "team": "SG Chateau Bonn",
     "games": 8,
     "wins": 4,
     "points": 549,
     "baskets": "-2"
-  },
-  {
-    "rank": 7,
-    "team": "TSV Bayer 04 Leverkusen 4",
-    "games": 6,
-    "wins": 3,
-    "points": 471,
-    "baskets": "20"
   },
   {
     "rank": 8,
@@ -66,10 +66,10 @@
   {
     "rank": 9,
     "team": "Radevormwalder TV",
-    "games": 7,
+    "games": 8,
     "wins": 3,
-    "points": 432,
-    "baskets": "-36"
+    "points": 484,
+    "baskets": "-65"
   },
   {
     "rank": 10,
