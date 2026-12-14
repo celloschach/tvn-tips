@@ -34,18 +34,18 @@
   {
     "rank": 5,
     "team": "TSV Bayer 04 Leverkusen 4",
-    "games": 7,
-    "wins": 4,
-    "points": 552,
-    "baskets": "49"
+    "games": 8,
+    "wins": 5,
+    "points": 662,
+    "baskets": "100"
   },
   {
     "rank": 6,
     "team": "Dragons Rhöndorf 4",
-    "games": 7,
-    "wins": 4,
-    "points": 505,
-    "baskets": "-17"
+    "games": 8,
+    "wins": 5,
+    "points": 584,
+    "baskets": "16"
   },
   {
     "rank": 7,
@@ -57,19 +57,19 @@
   },
   {
     "rank": 8,
-    "team": "VfL Gummersbach 2",
-    "games": 7,
-    "wins": 3,
-    "points": 418,
-    "baskets": "-77"
-  },
-  {
-    "rank": 9,
     "team": "Radevormwalder TV",
     "games": 8,
     "wins": 3,
     "points": 484,
     "baskets": "-65"
+  },
+  {
+    "rank": 9,
+    "team": "VfL Gummersbach 2",
+    "games": 9,
+    "wins": 3,
+    "points": 523,
+    "baskets": "-161"
   },
   {
     "rank": 10,
