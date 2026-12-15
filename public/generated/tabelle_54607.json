@@ -1,6 +1,14 @@
 [
   {
     "rank": 1,
+    "team": "SC Fast-Break Leverkusen 2",
+    "games": 9,
+    "wins": 7,
+    "points": 651,
+    "baskets": "123"
+  },
+  {
+    "rank": 2,
     "team": "TV Neunkirchen 2",
     "games": 8,
     "wins": 6,
@@ -8,20 +16,12 @@
     "baskets": "114"
   },
   {
-    "rank": 2,
-    "team": "SG Bergische Löwen 3",
-    "games": 8,
-    "wins": 6,
-    "points": 640,
-    "baskets": "112"
-  },
-  {
     "rank": 3,
-    "team": "SC Fast-Break Leverkusen 2",
-    "games": 8,
+    "team": "SG Bergische Löwen 3",
+    "games": 9,
     "wins": 6,
-    "points": 572,
-    "baskets": "114"
+    "points": 710,
+    "baskets": "103"
   },
   {
     "rank": 4,
