@@ -2,10 +2,10 @@
   {
     "rank": 1,
     "team": "TuS BW Königsdorf",
-    "games": 9,
-    "wins": 7,
-    "points": 719,
-    "baskets": "108"
+    "games": 10,
+    "wins": 8,
+    "points": 823,
+    "baskets": "153"
   },
   {
     "rank": 2,
@@ -34,58 +34,58 @@
   {
     "rank": 5,
     "team": "Telekom Baskets Bonn 3",
-    "games": 9,
+    "games": 10,
     "wins": 6,
-    "points": 753,
-    "baskets": "115"
+    "points": 836,
+    "baskets": "106"
   },
   {
     "rank": 6,
     "team": "DJK Südwest Köln 2",
-    "games": 9,
+    "games": 10,
     "wins": 5,
-    "points": 630,
-    "baskets": "7"
+    "points": 701,
+    "baskets": "-12"
   },
   {
     "rank": 7,
     "team": "TS Frechen",
-    "games": 9,
-    "wins": 4,
-    "points": 595,
-    "baskets": "-67"
+    "games": 10,
+    "wins": 5,
+    "points": 683,
+    "baskets": "-60"
   },
   {
     "rank": 8,
-    "team": "Dragons Rhöndorf 2",
-    "games": 9,
+    "team": "RheinStars Köln 3",
+    "games": 10,
     "wins": 4,
-    "points": 649,
-    "baskets": "-48"
+    "points": 813,
+    "baskets": "-7"
   },
   {
     "rank": 9,
-    "team": "RheinStars Köln 3",
-    "games": 9,
-    "wins": 3,
-    "points": 723,
-    "baskets": "-26"
+    "team": "Dragons Rhöndorf 2",
+    "games": 10,
+    "wins": 4,
+    "points": 708,
+    "baskets": "-93"
   },
   {
     "rank": 10,
     "team": "DJK Bad Münstereifel",
-    "games": 9,
+    "games": 10,
     "wins": 3,
-    "points": 598,
-    "baskets": "-149"
+    "points": 679,
+    "baskets": "-156"
   },
   {
     "rank": 11,
     "team": "Hürther BC",
-    "games": 9,
-    "wins": 2,
-    "points": 680,
-    "baskets": "-44"
+    "games": 10,
+    "wins": 3,
+    "points": 772,
+    "baskets": "-35"
   },
   {
     "rank": 12,

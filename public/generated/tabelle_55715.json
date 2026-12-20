@@ -33,19 +33,19 @@
   },
   {
     "rank": 5,
+    "team": "Bonner SV Roleber 2",
+    "games": 9,
+    "wins": 3,
+    "points": 286,
+    "baskets": "-381"
+  },
+  {
+    "rank": 6,
     "team": "TV Neunkirchen 2",
     "games": 7,
     "wins": 2,
     "points": 214,
     "baskets": "-266"
-  },
-  {
-    "rank": 6,
-    "team": "Bonner SV Roleber 2",
-    "games": 8,
-    "wins": 2,
-    "points": 218,
-    "baskets": "-398"
   },
   {
     "rank": 7,
@@ -58,10 +58,10 @@
   {
     "rank": 8,
     "team": "Dragons Rhöndorf 3",
-    "games": 7,
+    "games": 8,
     "wins": 0,
-    "points": 137,
-    "baskets": "-420"
+    "points": 188,
+    "baskets": "-437"
   },
   {
     "rank": 9,

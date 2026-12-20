@@ -9,11 +9,11 @@
   },
   {
     "rank": 2,
-    "team": "TV Neunkirchen 2",
-    "games": 8,
+    "team": "TSV Bayer 04 Leverkusen 4",
+    "games": 9,
     "wins": 6,
-    "points": 605,
-    "baskets": "114"
+    "points": 744,
+    "baskets": "107"
   },
   {
     "rank": 3,
@@ -25,27 +25,27 @@
   },
   {
     "rank": 4,
+    "team": "TV Neunkirchen 2",
+    "games": 9,
+    "wins": 6,
+    "points": 680,
+    "baskets": "107"
+  },
+  {
+    "rank": 5,
+    "team": "Dragons Rhöndorf 4",
+    "games": 9,
+    "wins": 6,
+    "points": 670,
+    "baskets": "37"
+  },
+  {
+    "rank": 6,
     "team": "TuS Mondorf",
     "games": 8,
     "wins": 5,
     "points": 616,
     "baskets": "-3"
-  },
-  {
-    "rank": 5,
-    "team": "TSV Bayer 04 Leverkusen 4",
-    "games": 8,
-    "wins": 5,
-    "points": 662,
-    "baskets": "100"
-  },
-  {
-    "rank": 6,
-    "team": "Dragons Rhöndorf 4",
-    "games": 8,
-    "wins": 5,
-    "points": 584,
-    "baskets": "16"
   },
   {
     "rank": 7,
@@ -57,19 +57,19 @@
   },
   {
     "rank": 8,
-    "team": "Radevormwalder TV",
-    "games": 8,
-    "wins": 3,
-    "points": 484,
-    "baskets": "-65"
-  },
-  {
-    "rank": 9,
     "team": "VfL Gummersbach 2",
     "games": 9,
     "wins": 3,
     "points": 523,
     "baskets": "-161"
+  },
+  {
+    "rank": 9,
+    "team": "Radevormwalder TV",
+    "games": 9,
+    "wins": 3,
+    "points": 549,
+    "baskets": "-86"
   },
   {
     "rank": 10,
