@@ -9,6 +9,14 @@
   },
   {
     "rank": 2,
+    "team": "TuS Mondorf",
+    "games": 9,
+    "wins": 6,
+    "points": 690,
+    "baskets": "5"
+  },
+  {
+    "rank": 3,
     "team": "TSV Bayer 04 Leverkusen 4",
     "games": 9,
     "wins": 6,
@@ -16,7 +24,7 @@
     "baskets": "107"
   },
   {
-    "rank": 3,
+    "rank": 4,
     "team": "SG Bergische Löwen 3",
     "games": 9,
     "wins": 6,
@@ -24,7 +32,7 @@
     "baskets": "103"
   },
   {
-    "rank": 4,
+    "rank": 5,
     "team": "TV Neunkirchen 2",
     "games": 9,
     "wins": 6,
@@ -32,20 +40,12 @@
     "baskets": "107"
   },
   {
-    "rank": 5,
+    "rank": 6,
     "team": "Dragons Rhöndorf 4",
     "games": 9,
     "wins": 6,
     "points": 670,
     "baskets": "37"
-  },
-  {
-    "rank": 6,
-    "team": "TuS Mondorf",
-    "games": 8,
-    "wins": 5,
-    "points": 616,
-    "baskets": "-3"
   },
   {
     "rank": 7,
@@ -74,10 +74,10 @@
   {
     "rank": 10,
     "team": "Troisdorfer LG",
-    "games": 8,
+    "games": 9,
     "wins": 1,
-    "points": 489,
-    "baskets": "-72"
+    "points": 555,
+    "baskets": "-80"
   },
   {
     "rank": 11,

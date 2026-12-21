@@ -10,10 +10,10 @@
   {
     "rank": 2,
     "team": "BG Köln",
-    "games": 9,
-    "wins": 7,
-    "points": 791,
-    "baskets": "106"
+    "games": 10,
+    "wins": 8,
+    "points": 891,
+    "baskets": "118"
   },
   {
     "rank": 3,
@@ -90,9 +90,9 @@
   {
     "rank": 12,
     "team": "Haarener TE",
-    "games": 9,
+    "games": 10,
     "wins": 0,
-    "points": 586,
-    "baskets": "-109"
+    "points": 674,
+    "baskets": "-121"
   }
 ]
